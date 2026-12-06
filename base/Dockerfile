@@ -1,4 +1,5 @@
-FROM ubuntu:24.04
+ARG UBUNTU_VERSION=24.04
+FROM ubuntu:${UBUNTU_VERSION}
 
 RUN groupadd -g 1001 user && \
     useradd -m -s /bin/bash -u 1001 -g 1001 user 

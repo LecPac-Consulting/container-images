@@ -1,4 +1,5 @@
-FROM ghcr.io/lecpac-consulting/container-images/base:stable
+ARG BASE_TAG=stable
+FROM ghcr.io/lecpac-consulting/container-images/base:${BASE_TAG}
 
 USER root
 
